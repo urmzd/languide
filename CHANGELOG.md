@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.8.0 (2026-12-01)
+
+### Features
+
+- move the language guides back from openlearn (#19) ([1535bf3](https://github.com/urmzd/languide/commit/1535bf332ccb0e1c6098fbe964af7dbfdb07cde7))
+
+### Misc
+
+- correct the history note in the archive notice ([0b2da6d](https://github.com/urmzd/languide/commit/0b2da6d0d24783dfa8b0780d689bb0b9596ad8da))
+- note that the project moved to urmzd/openlearn (#18) ([9f51076](https://github.com/urmzd/languide/commit/9f510765b43ffa52de754b3053f02050a22bdef5))
+- **release**: read the sr-releaser key from the release environment (#17) ([8367062](https://github.com/urmzd/languide/commit/8367062409bd7b483c434965884e406ad81fed26))
+- upgrade urmzd/sr action to v9 (#16) ([8093b1a](https://github.com/urmzd/languide/commit/8093b1a56381515a2311fe6058f198834bfb400e))
+- bump GitHub Actions to Node 24 majors and switch app token to client-id ([151015a](https://github.com/urmzd/languide/commit/151015af0e4dc0d6c261736efd4575a696c390e1))
+- **ci**: bump sr to v8, literal artifact paths ([ab71e64](https://github.com/urmzd/languide/commit/ab71e649257e1564260bf38d891f88fc45338888))
+- **ci**: drop force input and redundant artifacts override ([00cda3f](https://github.com/urmzd/languide/commit/00cda3f24632bf954328cba940ec233c5aa0c9f8))
+- **community**: add GitHub community-health files ([b318fb4](https://github.com/urmzd/languide/commit/b318fb434e22f4dd5af516fecc4fae921a6cb1c5))
+- **fix**: standardize README format ([cf46c40](https://github.com/urmzd/languide/commit/cf46c40ee4662c58d860af0e0b9d68f5589f89d7))
+
+[Full Changelog](https://github.com/urmzd/languide/compare/v0.7.1...v0.8.0)
+
+
 ## 0.7.1 (2026-04-19)
 
 ### Bug Fixes
