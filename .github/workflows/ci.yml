@@ -38,7 +38,12 @@ jobs:
             texlive-lang-cjk \
             texlive-lang-greek \
             texlive-lang-spanish \
+            texlive-lang-french \
+            texlive-lang-cyrillic \
+            texlive-lang-arabic \
             fonts-noto-cjk \
+            fonts-noto-core \
+            fonts-dejavu \
             fonts-ipafont-gothic \
             fonts-ipafont-mincho
 

@@ -63,3 +63,8 @@ packages:
     artifacts:
       - outputs/japanese-guide.pdf
       - outputs/spanish-guide.pdf
+      - outputs/arabic-guide.pdf
+      - outputs/french-guide.pdf
+      - outputs/mandarin-guide.pdf
+      - outputs/russian-guide.pdf
+      - outputs/tajik-guide.pdf
