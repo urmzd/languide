@@ -48,6 +48,8 @@
 
 ## Understanding Directions You'll Hear
 
+![A route on a street grid in three legs: Siga todo recto go straight, Gire a la derecha turn right, Gire a la izquierda turn left, ending Al final de la calle, at the end of the street.](../figures/route.svg)
+
 | Spanish | English | Pronunciation |
 |---------|---------|---------------|
 | Siga todo recto | Go straight | SEE-gah TOH-doh RREHK-toh |

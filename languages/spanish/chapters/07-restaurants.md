@@ -18,6 +18,8 @@
 
 ### Step 2: Ordering
 
+![A drinks order: you say Agua, por favor, the waiter asks ¿Con gas o sin gas?, and you answer Agua sin gas.](../figures/dialogue-restaurant.svg)
+
 | English | Spanish | Pronunciation | Notes |
 |---------|---------|---------------|-------|
 | The menu, please | La carta/el menú, por favor | lah KAHR-tah / ehl meh-NOO por fah-BOR | carta = more common in Spain |
