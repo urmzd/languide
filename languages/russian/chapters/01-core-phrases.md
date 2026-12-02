@@ -8,6 +8,8 @@ This chapter gives the phrases that every other chapter builds on. It starts wit
 
 Russian marks politeness with the word for "you" and with the shape of the request. Learn one request at all three levels. Then apply the same logic everywhere.
 
+![The request "Help me" at three levels: Помоги, пожалуйста casual, Помогите, пожалуйста polite, and Не могли бы вы мне помочь? very polite, with the transliteration under each.](../figures/tiers.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | Help me (casual) | Помоги, пожалуйста | pomogí, pozháluysta | Casual, ты: friends, family |

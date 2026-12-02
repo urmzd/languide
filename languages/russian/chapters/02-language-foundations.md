@@ -33,6 +33,8 @@ Russian leaves out "am", "is" and "are" in the present tense. In writing, a dash
 
 The endings show who does what, so the word order can move. The neutral order is subject, verb, object. New or important information goes to the end of the sentence.
 
+![Two sentences as rows of word boxes: Анна читает отчёт in the neutral order, and Отчёт читает Анна with the object first. The endings show who does what.](../figures/word-order.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | Anna is reading the report | Анна читает отчёт | Ánna chitáyet otchyót | Neutral order |

@@ -68,6 +68,8 @@ This chapter covers asking the way, understanding the answer, reading an address
 
 ### Movement
 
+![A route on a street grid in three legs: Идите прямо go straight, Поверните направо turn right, Поверните налево turn left, ending На углу, on the corner.](../figures/route.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | Go straight | Идите прямо | idíte pryámo | Polite command |

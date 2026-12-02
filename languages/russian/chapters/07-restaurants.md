@@ -59,6 +59,8 @@ This chapter follows a meal from the door to the bill. It also covers coffee sho
 
 ### Step 2: Ordering
 
+![An order at the table: the waiter asks Что будете заказывать?, you say Я буду борщ, the waiter asks Что-нибудь ещё?, and you answer Это всё, спасибо.](../figures/dialogue-restaurant.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | The menu, please | Меню, пожалуйста | menyú, pozháluysta | Standard |
