@@ -592,6 +592,8 @@ Bowing is the traditional Japanese greeting and shows respect. While handshakes 
 
 #### Types of Bows
 
+![Three bows from light to deep: 会釈 Eshaku at 15 degrees, 敬礼 Keirei at 30 degrees, and 最敬礼 Saikeirei at 45 degrees or more.](../figures/bows.svg)
+
 **Eshaku (会釈) - Light Bow**
 - **Angle**: 15 degrees
 - **When to use**: Casual greetings, passing acquaintances, acknowledging someone

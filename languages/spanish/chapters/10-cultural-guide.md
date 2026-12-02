@@ -228,6 +228,8 @@ Porteños (Buenos Aires residents) are expressive, intellectual, and passionate.
 
 ### Emergency Numbers
 
+![The general emergency number in each country: 112 in Spain, 911 in Mexico and in Buenos Aires, 123 in Colombia, 131/133 in Chile, and 105 in Peru.](../figures/emergency-numbers.svg)
+
 | Country | Police | Ambulance | General Emergency |
 |---------|--------|-----------|-------------------|
 | Spain | 091 (National), 092 (Local) | 061 | **112** (all emergencies) |

@@ -316,5 +316,47 @@
         "kind": "info"
       }
     ]
+  },
+  {
+    "name": "emergency-numbers",
+    "type": "signs",
+    "items": [
+      {
+        "text": "112",
+        "meaning": "Spain",
+        "reading": "all emergencies",
+        "kind": "warn"
+      },
+      {
+        "text": "911",
+        "meaning": "Mexico",
+        "kind": "warn",
+        "reading": "general emergency"
+      },
+      {
+        "text": "911",
+        "meaning": "Argentina",
+        "kind": "warn",
+        "reading": "in Buenos Aires"
+      },
+      {
+        "text": "123",
+        "meaning": "Colombia",
+        "kind": "warn",
+        "reading": "general emergency"
+      },
+      {
+        "text": "131/133",
+        "meaning": "Chile",
+        "kind": "warn",
+        "reading": "general emergency"
+      },
+      {
+        "text": "105",
+        "meaning": "Peru",
+        "kind": "warn",
+        "reading": "general emergency"
+      }
+    ]
   }
 ]
