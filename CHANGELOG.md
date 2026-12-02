@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.0 (2026-12-02)
+
+### Features
+
+- **figures**: figures for every chapter that teaches a structure (#21) ([4531fe6](https://github.com/urmzd/languide/commit/4531fe65d46de6d28dbfe15095c1f67cbf74e717))
+
+[Full Changelog](https://github.com/urmzd/languide/compare/v0.9.0...v0.10.0)
+
+
 ## 0.9.0 (2026-12-02)
 
 ### Features
