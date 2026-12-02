@@ -126,6 +126,8 @@ This chapter covers the subway, buses, taxis and ride-hailing, trains, flights a
 
 ### Getting In and Stating the Destination
 
+![A taxi exchange: you say 师傅，去机场, the driver asks 走高速吗？, and you answer 走高速吧.](../figures/dialogue-taxi.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | Driver, hello | 师傅，你好 | Shīfu, nǐ hǎo | Polite. Mainland. Taiwan: 司机先生 (sījī xiānsheng) |

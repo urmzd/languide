@@ -85,6 +85,8 @@ These are the spoken equivalents. Use them in casual conversation.
 
 The same request has three levels. Use the **polite** level with every person that you do not know well.
 
+![The request for the menu at three levels: أعطني القائمة casual, القائمة من فضلك polite, and لو تكرمت، أريد القائمة very polite, with the transliteration under each.](../figures/tiers.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | Give me the menu | أعطني القائمة | aʿṭinī al-qāʾima | Casual. To a woman: أعطيني (aʿṭīnī) |

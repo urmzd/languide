@@ -23,6 +23,8 @@ When you address a woman, من فضلك is min faḍliki and لو سمحت is la
 
 ## Booking and Check-In
 
+![A check-in at the front desk: عندي حجز, جواز السفر من فضلك, تفضل, and وقع هنا من فضلك.](../figures/dialogue-hotel.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | I have a booking | عندي حجز | ʿindī ḥajz | Same in Levantine |

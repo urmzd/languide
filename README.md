@@ -144,11 +144,15 @@ The script needs `rsvg-convert`, `hb-shape` (HarfBuzz) and `fc-query` (fontconfi
 | Type | Shows | Used in |
 |------|-------|---------|
 | `signs` | Six words as sign plates, with meaning and reading | Every guide |
-| `tones` | Pitch contours on a scale from 1 to 5 | Mandarin |
-| `segments` | One sentence with each part marked by script | Japanese |
+| `tones` | Pitch contours on a scale from 1 to 5 | Mandarin, Japanese |
+| `segments` | One sentence with parts marked: by script, stress or sound | Japanese, French, Russian, Spanish, Tajik |
 | `lookalikes` | Letters that look like Latin letters, with their sounds | Russian |
 | `joining` | One Arabic-script word with its joined groups | Arabic |
 | `two-scripts` | The same words in two scripts | Tajik and Persian |
+| `word-order` | A sentence as word boxes with their roles | Every guide |
+| `tiers` | One meaning at three politeness levels | Most guides |
+| `dialogue` | A short exchange, turn by turn | Scenario and work chapters |
+| `route` | A walk on a street grid with its phrases | Every guide |
 
 ### CLI Reference
 

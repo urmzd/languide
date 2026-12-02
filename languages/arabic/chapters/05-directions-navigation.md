@@ -77,6 +77,8 @@ When you address a woman, من فضلك is min faḍliki and لو سمحت is la
 
 ### Commands
 
+![A route on a street grid in three legs: اذهب مباشرة go straight ahead, انعطف يمينا turn right, انعطف يسارا turn left, ending with استمر حتى إشارة المرور, continue to the traffic light.](../figures/route.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | Go straight ahead | اذهب مباشرة | idhhab mubāsharatan | To a woman: اذهبي (idhhabī). Levantine: روح دغري (rūḥ dughrī) |

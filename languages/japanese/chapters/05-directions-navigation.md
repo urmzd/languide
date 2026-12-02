@@ -1,6 +1,9 @@
 # Chapter 4: Directions, Walking, and Navigation
 
 ## Core Direction Words
+
+![A route on a street grid in three legs: まっすぐ straight, 右 right, 左 left, ending at the 交差点, the intersection.](../figures/route.svg)
+
 | English | Japanese | Romaji | Notes |
 | --- | --- | --- | --- |
 | straight | まっすぐ | massugu | |

@@ -48,6 +48,8 @@ This chapter covers booking, check-in, requests, problems and check-out. The las
 
 ## Checking In
 
+![A check-in at the front desk: Bonjour, j'ai une réservation, À quel nom?, Au nom de Morgan, Une pièce d'identité, s'il vous plaît?, and Voici ma pièce d'identité.](../figures/dialogue-hotel.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | Hello, I have a booking | Bonjour, j'ai une réservation | bohn-zhoor zhay ewn ray-zehr-vah-syohn | At the desk |

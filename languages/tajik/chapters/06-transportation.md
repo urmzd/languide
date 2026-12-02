@@ -226,6 +226,8 @@ This chapter covers taxis, city buses, trains, airports, borders and the road. T
 
 Read the dialogue aloud in each script. A is a passenger. B is a driver.
 
+![A taxi fare in four turns, each in Cyrillic and in Persian script: Салом. То фурудгоҳ чанд пул мешавад?, Панҷоҳ сомонӣ., Қимат аст. Чил сомонӣ мешавад?, and Майлаш, нишинед.](../figures/dialogue-taxi.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | A: Hello. How much is it to the airport? | Салом. То фурудгоҳ чанд пул мешавад? | سلام. تا فرودگاه چند پول می شود؟ | Salom. To furudgoh chand pul meshavad? |  |

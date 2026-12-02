@@ -58,6 +58,8 @@ This chapter covers booking, check-in, requests during a stay, problems, check-o
 
 ### What You Say
 
+![A check-in at the front desk: 您有预订吗？, 我订了房间, 请出示您的证件, 这是我的护照, and 这是您的房卡.](../figures/dialogue-hotel.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | Hello, I would like to check in | 你好，我要办入住 | Nǐ hǎo, wǒ yào bàn rùzhù | Standard |

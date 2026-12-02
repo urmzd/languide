@@ -259,6 +259,8 @@ A heritage speaker hears these phrases at every family meal. A learner needs the
 
 Read the dialogue aloud in each script. A is a guest. B is a waiter.
 
+![A teahouse exchange in four turns, each in Cyrillic and in Persian script: Салом. Мизи холӣ доред?, Ҳа, марҳамат. Чанд нафар ҳастед?, Ду нафар. Таомнома доред?, and Марҳамат. Имрӯз ош ва шӯрбо дорем.](../figures/dialogue-restaurant.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | A: Hello. Do you have a free table? | Салом. Мизи холӣ доред? | سلام. میز خالی دارید؟ | Salom. Mizi kholī dored? |  |

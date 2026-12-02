@@ -39,6 +39,8 @@ This chapter covers clothes shops, supermarkets, markets, phone shops, pharmacie
 
 ## Entering and Browsing
 
+![A shop exchange: Вам помочь?, Я просто смотрю, спасибо, Вам что-нибудь подсказать?, and Да, помогите, пожалуйста.](../figures/dialogue-shop.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | Can I help you? | Вам помочь? | vam pomóch' | Staff ask |

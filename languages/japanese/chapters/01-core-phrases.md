@@ -64,6 +64,8 @@ These reusable patterns let you express many ideas by swapping words in the slot
 
 ### Thank You Expressions
 
+![The words "Thank you" at three levels: ありがとう casual, ありがとうございます polite, and どうもありがとうございます very polite, with the romaji under each.](../figures/tiers.svg)
+
 | English | Japanese | Romaji | Formality |
 |---------|----------|--------|-----------|
 | Thanks | ありがとう | arigatō | Casual |

@@ -132,6 +132,8 @@ Spanish has very predictable stress rules, and accent marks (´) tell you when t
 
 ### Default Stress Rules
 
+![The word ha-bla-mos with the stressed syllable marked: words ending in a vowel, n or s take stress on the second-to-last syllable.](../figures/stress.svg)
+
 | Rule | Pattern | Example |
 |------|---------|---------|
 | Words ending in vowel, **n**, or **s** | Stress **second-to-last** syllable | ha-**bla**-mos, re-**pi**-ten |

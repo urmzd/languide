@@ -317,6 +317,8 @@ The email below asks a client to sign a contract. Вы and Вам carry a capita
 
 ### Phone
 
+![A phone call: the assistant says Да, слушаю вас, you ask Можно поговорить с Иваном Петровичем?, the answer is Его сейчас нет, and you say Я перезвоню.](../figures/dialogue-work.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | Hello | Алло | alló | Answering any call |

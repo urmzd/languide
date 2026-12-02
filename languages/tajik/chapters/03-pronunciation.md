@@ -205,6 +205,8 @@ At the start of a word and between two vowels, Tajik does not write ъ: илм (
 
 Stress falls on the **last syllable** of most words. Some endings never take stress. Two verb prefixes always take it.
 
+![The word китоб with its stressed syllable marked: stress falls on the last syllable, ки-ТОБ.](../figures/stress.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | book | китоб | کتاب | kitob | Stress: ki-TOB |

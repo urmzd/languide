@@ -494,6 +494,8 @@ Unlike English which uses stress (volume and force), Japanese uses **pitch accen
 
 #### Minimal Pairs (words that differ only by pitch):
 
+![Pitch contours of three words that sound like hashi: chopsticks fall from high to low, bridge rises from low to high, and edge stays high.](../figures/pitch.svg)
+
 | Word | Pitch Pattern | Meaning |
 |------|---------------|---------|
 | **hashi** | High-low | chopsticks |

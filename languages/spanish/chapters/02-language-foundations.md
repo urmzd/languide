@@ -8,6 +8,8 @@ Spanish follows **Subject-Verb-Object (SVO)** order, similar to English. However
 
 ### Basic Word Order
 
+![Two sentences as rows of word boxes: (Yo) quiero agua, and El restaurante cierra a las diez. The subject comes first, then the verb, then the object or time.](../figures/word-order.svg)
+
 | English | Spanish | Notes |
 |---------|---------|-------|
 | I want water | (Yo) quiero agua | Subject "yo" is optional |

@@ -125,6 +125,8 @@ Russian has ten vowel letters but only six vowel sounds. The letters come in pai
 
 Unstressed vowels lose their full sound. Two rules cover most cases.
 
+![The word спасибо with the stressed syllable си marked and the unstressed о marked: it sounds like spasíba.](../figures/vowel-reduction.svg)
+
 - **Unstressed о sounds like "a".** In the syllable just before the stress it is a clear "a". In other syllables it is a weak "uh".
 - **Unstressed е and я sound like a short "i".**
 

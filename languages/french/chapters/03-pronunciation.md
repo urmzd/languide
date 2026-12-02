@@ -144,6 +144,8 @@ An unaccented "e" in the middle of a word is often not pronounced. The respellin
 
 To make a nasal vowel, say the vowel and let the air pass through your nose and mouth together. Your tongue does **not** touch the roof of your mouth. There is no "n" at the end.
 
+![The phrase un bon vin blanc with its nasal vowels marked: un and vin are ehn, bon is ohn, and blanc is ahn.](../figures/nasal-vowels.svg)
+
 | Sound | Spellings | Example | Pronunciation | Meaning |
 |-------|-----------|---------|---------------|---------|
 | ahn | an, am, en, em | France, temps, enfant | frahnss, tahn, ahn-fahn | France, time, child |

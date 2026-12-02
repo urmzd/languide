@@ -12,6 +12,8 @@ Tajik grammar is regular. There is no grammatical gender. There are no articles.
 
 The verb goes last. The order is **subject, time, place, object, verb**.
 
+![Two sentences as rows of word boxes: Мо фардо ба бозор меравем with subject, time, place and verb, and Ман китоб мехонам with subject, object and verb. The verb goes last.](../figures/word-order.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | I read a book | Ман китоб мехонам | من کتاب می خوانم | Man kitob mekhonam | Word for word: I book read |

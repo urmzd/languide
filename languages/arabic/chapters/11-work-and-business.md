@@ -335,6 +335,8 @@ Work chat is short and often in dialect. The MSA forms are always acceptable.
 
 ## Phone and Video Calls
 
+![A phone call: the assistant says هو غير موجود الآن, you say أرجو أن يتصل بي, and the assistant says شكرا على اتصالك.](../figures/dialogue-work.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | Hello (on the telephone) | ألو | alū | All varieties. Then give a normal greeting |

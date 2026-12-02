@@ -246,6 +246,8 @@ Both words mean "you". **Tú** is informal and **usted** is formal. The choice c
 
 ### Phone
 
+![A phone call: the assistant answers ¿Dígame?, you ask ¿Puedo dejar un mensaje?, and the assistant says Un momento, por favor.](../figures/dialogue-work.svg)
+
 | English | Spanish | Pronunciation | Notes |
 |---------|---------|---------------|-------|
 | Hello? (answering) | ¿Dígame? | DEE-gah-meh | Spain |

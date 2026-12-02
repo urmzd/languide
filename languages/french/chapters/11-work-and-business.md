@@ -347,6 +347,8 @@ Chat is less formal than email, but it still opens with a greeting.
 
 ### On the Phone
 
+![A phone call: you ask Je voudrais parler à Madame Roy, s'il vous plaît, the assistant says Elle n'est pas disponible pour le moment, and you ask Pouvez-vous lui demander de me rappeler?](../figures/dialogue-work.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | Hello? | Allô? | ah-loh | Answering a personal phone |

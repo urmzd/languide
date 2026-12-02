@@ -18,6 +18,8 @@ Tajik has two words for "you". The choice sets the tone of the whole sentence.
 
 ### One Meaning in Three Tiers
 
+![The question "How are you?" at three levels, each in Cyrillic and in Persian script: Ту чӣ хел? casual, Шумо чӣ хел? polite, and Аҳволи шумо чӣ тавр аст? very polite.](../figures/tiers.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | Hello | Салом | سلام | Salom | Casual |

@@ -72,6 +72,8 @@ This chapter covers hotels from booking to check-out. It also covers renting an 
 
 ## Check-In
 
+![A check-in at the front desk: Здравствуйте, у меня бронь, Ваш паспорт, пожалуйста, Вот мой паспорт, and Вот ваш ключ.](../figures/dialogue-hotel.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | Hello, I have a booking | Здравствуйте, у меня бронь | zdrávstvuyte, u menyá bron' | Standard opener |

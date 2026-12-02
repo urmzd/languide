@@ -156,6 +156,8 @@ This chapter covers tickets, the metro, buses, trains, taxis and airports. It al
 
 Most people order a taxi in an app. The driver may still call you, so these phrases matter.
 
+![A taxi ride: the driver asks Куда едем?, you say В аэропорт, пожалуйста, the driver asks Наличными или картой?, and you answer Оплата в приложении.](../figures/dialogue-taxi.svg)
+
 ### Ordering and Starting
 
 | English | Russian | Transliteration | Notes |

@@ -24,6 +24,8 @@ This chapter follows a meal from the door to the bill, then covers dietary needs
 
 ## Dining Flow: Arrival to Payment
 
+![A short exchange in a restaurant: you ask for a table with Bonjour, une table pour deux, s'il vous plaît, ask Qu'est-ce que vous recommandez?, order Comme plat, le poulet, and the waiter asks Quelle cuisson?](../figures/dialogue-restaurant.svg)
+
 ### Step 1: Booking and Arriving
 
 | English | French | Pronunciation | Notes |

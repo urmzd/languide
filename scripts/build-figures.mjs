@@ -43,8 +43,8 @@ function oklch(l, c, h) {
 	}).join('')}`;
 }
 const THEMES = {
-	light: { ink: oklch(0.145, 0, 0), paper: '#ffffff', muted: oklch(0.46, 0, 0), rule: oklch(0.87, 0, 0), green: oklch(0.5, 0.15, 145), gold: oklch(0.84, 0.18, 87), onGold: oklch(0.2, 0.04, 87) },
-	dark: { ink: oklch(0.985, 0, 0), paper: oklch(0.145, 0, 0), muted: oklch(0.708, 0, 0), rule: oklch(0.4, 0, 0), green: oklch(0.72, 0.15, 145), gold: oklch(0.86, 0.18, 87), onGold: oklch(0.2, 0.04, 87) },
+	light: { ink: oklch(0.145, 0, 0), paper: '#ffffff', muted: oklch(0.46, 0, 0), rule: oklch(0.87, 0, 0), green: oklch(0.5, 0.15, 145), gold: oklch(0.84, 0.18, 87), onGold: oklch(0.2, 0.04, 87), greenLow: oklch(0.95, 0.04, 145) },
+	dark: { ink: oklch(0.985, 0, 0), paper: oklch(0.145, 0, 0), muted: oklch(0.708, 0, 0), rule: oklch(0.4, 0, 0), green: oklch(0.72, 0.15, 145), gold: oklch(0.86, 0.18, 87), onGold: oklch(0.2, 0.04, 87), greenLow: oklch(0.3, 0.06, 145) },
 };
 
 const W = 400;
@@ -100,7 +100,7 @@ const shapes = new Map();
 function shape(text, family, weight) {
 	const key = `${family}|${weight}|${text}`;
 	if (!shapes.has(key)) {
-		const glyphs = JSON.parse(tool('hb-shape', [path.join(FONT_DIR, FONTS[family].file), `--variations=wght=${weight}`, '--output-format=json', '--font-size=1000', text]));
+		const glyphs = JSON.parse(tool('hb-shape', [path.join(FONT_DIR, FONTS[family].file), `--variations=wght=${weight}`, '--output-format=json', '--font-size=1000', `--text=${text}`]));
 		shapes.set(key, glyphs);
 	}
 	return shapes.get(key);
@@ -124,6 +124,31 @@ class Figure {
 	}
 	width(value, size, weight = 400) {
 		return widthOf(value, fontFor(value, this.han), weight, size);
+	}
+	// Breaks text into lines no wider than `max`: at spaces, or between any two
+	// characters for Chinese and Japanese, which have no spaces.
+	wrap(value, size, weight, max) {
+		const cjk = SCRIPT.cjk.test(value) && !value.includes(' ');
+		const units = cjk ? [...value] : value.split(' ');
+		const glue = cjk ? '' : ' ';
+		const lines = [];
+		let current = '';
+		for (const unit of units) {
+			const next = current ? current + glue + unit : unit;
+			// Punctuation never starts a line.
+			if (current && this.width(next, size, weight) > max && !/^[、。，！？：；）」』]$/.test(unit)) {
+				lines.push(current);
+				current = unit;
+			} else current = next;
+		}
+		if (current) lines.push(current);
+		return lines;
+	}
+	// Draws wrapped text and returns the y below its last line.
+	paragraph(value, { x, y, size, weight = 400, fill = this.theme.ink, anchor = 'start', max, leading = 1.3 }) {
+		const lines = this.wrap(value, size, weight, max);
+		lines.forEach((line, index) => this.text(line, { x, y: y + index * size * leading, size, weight, fill, anchor }));
+		return y + (lines.length - 1) * size * leading;
 	}
 	rect({ x, y, width, height, radius = 0, fill = 'none', stroke }) {
 		this.parts.push(`<rect x="${round(x)}" y="${round(y)}" width="${round(width)}" height="${round(height)}" rx="${radius}" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="1"` : ''}/>`);
@@ -236,8 +261,9 @@ function segments(fig, { sentence, reading, meaning, legend }) {
 		const fill = entry.style === 'accent' ? theme.green : entry.style === 'highlight' ? theme.onGold : theme.ink;
 		fig.text(entry.sample, { x, y, size, weight: 500, fill, anchor: 'start' });
 		if (entry.style === 'accent') fig.line([[x + 1, y + size * 0.3], [x + width - 1, y + size * 0.3]], { stroke: theme.green, width: 2.5 });
-		fig.text(entry.name, { x: 64, y: y - 2, size: 16, weight: 600, anchor: 'start' });
-		fig.text(entry.use, { x: 64 + fig.width(entry.name, 16, 600) + 10, y: y - 2, size: 15, fill: theme.muted, anchor: 'start' });
+		const nameX = Math.max(64, x + width + 16);
+		fig.text(entry.name, { x: nameX, y: y - 2, size: 16, weight: 600, anchor: 'start' });
+		fig.text(entry.use, { x: nameX + fig.width(entry.name, 16, 600) + 10, y: y - 2, size: 15, fill: theme.muted, anchor: 'start', max: W - nameX - fig.width(entry.name, 16, 600) - 10 });
 	});
 	fig.height = 164 + (legend.length - 1) * 40 + 14;
 }
@@ -322,7 +348,165 @@ function twoScripts(fig, { left, right, rows }) {
 	fig.height = 52 + rows.length * 84 - 6;
 }
 
-const TYPES = { signs, tones, segments, lookalikes, joining, 'two-scripts': twoScripts };
+// Word order: one sentence as a row of word boxes, each labelled with its
+// role. Green marks the verb, gold marks what the language moves (time,
+// place, a particle), and a plain box everything else. Arabic script runs
+// from right to left, so its first word stands at the right.
+function wordOrder(fig, { sentences, rtl = false, legend }) {
+	const { theme } = fig;
+	const fills = { verb: 'accent', time: 'highlight', place: 'highlight', particle: 'highlight' };
+	const gap = 6;
+	let y = 0;
+	sentences.forEach((sentence, index) => {
+		if (index) {
+			fig.line([[0, y + 10], [W, y + 10]]);
+			y += 24;
+		}
+		let size = 24;
+		const widthFor = (s) => sentence.parts.reduce((sum, part) => sum + Math.max(fig.width(part.text, s, 600), fig.width(part.role, 12, 600)) + 20, 0) + gap * (sentence.parts.length - 1);
+		while (widthFor(size) > W && size > 14) size -= 1;
+		if (widthFor(size) > W) throw new Error(`word-order: "${sentence.meaning}" is too long for one row`);
+		const boxes = sentence.parts.map((part) => ({ part, width: Math.max(fig.width(part.text, size, 600), fig.width(part.role, 12, 600)) + 20 }));
+		let x = (W - widthFor(size)) / 2;
+		const ordered = rtl ? [...boxes].reverse() : boxes;
+		for (const { part, width } of ordered) {
+			const role = fills[part.role.toLowerCase()] ?? 'plain';
+			const fill = role === 'accent' ? theme.green : role === 'highlight' ? theme.gold : 'none';
+			const ink = role === 'accent' ? theme.paper : role === 'highlight' ? theme.onGold : theme.ink;
+			fig.rect({ x: x + 0.5, y: y + 0.5, width: width - 1, height: size * 1.9, radius: 8, fill, stroke: role === 'plain' ? theme.rule : undefined });
+			fig.text(part.text, { x: x + width / 2, y: y + size * 1.32, size, weight: 600, fill: ink });
+			fig.text(part.role, { x: x + width / 2, y: y + size * 1.9 + 17, size: 12, weight: 600, fill: theme.muted });
+			x += width + gap;
+		}
+		y += size * 1.9 + 44;
+		if (sentence.reading) {
+			fig.text(sentence.reading, { x: W / 2, y, size: 16, fill: theme.muted, max: W });
+			y += 24;
+		}
+		fig.text(sentence.meaning, { x: W / 2, y, size: 16, weight: 600, max: W });
+		y += 10;
+	});
+	if (legend) {
+		fig.text(legend, { x: W / 2, y: y + 12, size: 14, fill: theme.muted, max: W });
+		y += 18;
+	}
+	fig.height = y;
+}
+
+// Tiers: one meaning said three ways, from casual to very polite. Each step
+// down adds a filled mark, so the ladder reads without the labels.
+function tiers(fig, { meaning, items }) {
+	const { theme } = fig;
+	const marks = 3;
+	fig.text(meaning, { x: 0, y: 18, size: 17, weight: 600, anchor: 'start', max: W });
+	let y = 34;
+	items.forEach((item, index) => {
+		fig.line([[0, y], [W, y]]);
+		for (let mark = 0; mark < marks; mark++) {
+			const filled = mark <= index;
+			fig.rect({ x: mark * 14, y: y + 16, width: 10, height: 10, radius: 5, fill: filled ? theme.green : 'none', stroke: filled ? undefined : theme.rule });
+		}
+		fig.text(item.level, { x: 0, y: y + 46, size: 13, weight: 600, fill: theme.muted, anchor: 'start' });
+		const left = 92;
+		const rtl = SCRIPT.arabic.test(item.text);
+		let bottom = fig.paragraph(item.text, { x: rtl ? W : left, y: y + 30, size: 22, weight: 600, anchor: rtl ? 'end' : 'start', max: W - left });
+		if (item.second) bottom = fig.paragraph(item.second, { x: W, y: bottom + 32, size: 22, weight: 500, anchor: 'end', max: W - left });
+		bottom = fig.paragraph(item.reading, { x: left, y: bottom + 24, size: 15, fill: theme.muted, max: W - left });
+		y = Math.max(bottom, y + 52) + 16;
+	});
+	fig.height = y - 6;
+}
+
+// Dialogue: a short exchange as two columns of turns. The first speaker
+// stands at the left, the second at the right, each turn with its reading
+// and meaning under it.
+function dialogue(fig, { speakers, turns }) {
+	const { theme } = fig;
+	const bubble = W * 0.8;
+	let y = 0;
+	turns.forEach((turn) => {
+		const right = turn.who === 'B';
+		const name = speakers[turn.who];
+		if (!name) throw new Error(`dialogue: speaker ${turn.who} has no name`);
+		const pad = 12;
+		const inner = bubble - pad * 2;
+		const x = right ? W - bubble : 0;
+		fig.text(name, { x: right ? W : 0, y: y + 12, size: 12, weight: 600, fill: theme.muted, anchor: right ? 'end' : 'start' });
+		y += 20;
+		// Lay the text out first, then put the bubble behind it at the height it took.
+		const behind = fig.parts.length;
+		const rtl = SCRIPT.arabic.test(turn.text);
+		let bottom = fig.paragraph(turn.text, { x: rtl ? x + bubble - pad : x + pad, y: y + pad + 18, size: 20, weight: 600, anchor: rtl ? 'end' : 'start', max: inner, leading: 1.3 });
+		if (turn.second) bottom = fig.paragraph(turn.second, { x: x + bubble - pad, y: bottom + 26, size: 20, weight: 500, anchor: 'end', max: inner, leading: 1.3 });
+		bottom = fig.paragraph(turn.reading, { x: x + pad, y: bottom + 22, size: 14, fill: theme.muted, max: inner, leading: 1.35 });
+		bottom = fig.paragraph(turn.meaning, { x: x + pad, y: bottom + 19, size: 14, weight: 600, max: inner, leading: 1.35 });
+		const height = bottom + 5 + pad - y;
+		const text = fig.parts.splice(behind);
+		fig.rect({ x: x + 0.5, y: y + 0.5, width: bubble - 1, height, radius: 12, fill: right ? theme.greenLow : 'none', stroke: right ? theme.green : theme.rule });
+		fig.parts.push(...text);
+		y += height + 12;
+	});
+	fig.height = y - 12;
+}
+
+// Route: a walk on a street grid, one leg for each instruction, from the
+// start (a dot) to the goal (a ring). Each leg carries its phrase.
+function route(fig, { steps, goal }) {
+	const { theme } = fig;
+	const block = 70;
+	const headings = { up: [0, -1], right: [1, 0], down: [0, 1], left: [-1, 0] };
+	const turn = { up: { left: 'left', right: 'right' }, right: { left: 'up', right: 'down' }, down: { left: 'right', right: 'left' }, left: { left: 'down', right: 'up' } };
+	let heading = 'up';
+	let at = [0, 0];
+	const legs = [];
+	for (const step of steps) {
+		if (step.move === 'left' || step.move === 'right') heading = turn[heading][step.move];
+		const [dx, dy] = headings[heading];
+		const blocks = step.blocks ?? 2;
+		const to = [at[0] + dx * blocks, at[1] + dy * blocks];
+		legs.push({ from: at, to, step });
+		at = to;
+	}
+	const xs = legs.flatMap((leg) => [leg.from[0], leg.to[0]]);
+	const ys = legs.flatMap((leg) => [leg.from[1], leg.to[1]]);
+	const [minX, maxX, minY, maxY] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+	const mapWidth = (maxX - minX) * block;
+	const left = (W - mapWidth) / 2;
+	const top = 40;
+	const px = ([gx, gy]) => [left + (gx - minX) * block, top + (gy - minY) * block];
+	// Streets: the grid lines around the route.
+	for (let gx = minX - 1; gx <= maxX + 1; gx++) fig.line([px([gx, minY - 0.5]), px([gx, maxY + 0.5])], { stroke: theme.rule, width: 8 });
+	for (let gy = minY; gy <= maxY; gy++) fig.line([px([minX - 1.4, gy]), px([maxX + 1.4, gy])], { stroke: theme.rule, width: 8 });
+	fig.line(legs.flatMap((leg, index) => (index ? [px(leg.to)] : [px(leg.from), px(leg.to)])), { stroke: theme.green, width: 4 });
+	const [sx, sy] = px(legs[0].from);
+	fig.rect({ x: sx - 7, y: sy - 7, width: 14, height: 14, radius: 7, fill: theme.ink });
+	const [gx, gy] = px(at);
+	fig.rect({ x: gx - 9, y: gy - 9, width: 18, height: 18, radius: 9, fill: theme.paper, stroke: theme.green });
+	fig.rect({ x: gx - 4, y: gy - 4, width: 8, height: 8, radius: 4, fill: theme.green });
+	fig.text(goal.text, { x: gx, y: gy - 18, size: 18, weight: 600 });
+	// Phrases: numbered on the map, written out below it.
+	legs.forEach((leg, index) => {
+		const [ax, ay] = px(leg.from);
+		const [bx, by] = px(leg.to);
+		const mx = (ax + bx) / 2 + (ax === bx ? 14 : 0);
+		const my = (ay + by) / 2 + (ay === by ? -12 : 0);
+		fig.rect({ x: mx - 10, y: my - 10, width: 20, height: 20, radius: 10, fill: theme.gold });
+		fig.text(String(index + 1), { x: mx, y: my + 5, size: 13, weight: 700, fill: theme.onGold });
+	});
+	let y = top + (maxY - minY) * block + 52;
+	legs.forEach((leg, index) => {
+		fig.rect({ x: 0, y: y - 14, width: 20, height: 20, radius: 10, fill: theme.gold });
+		fig.text(String(index + 1), { x: 10, y: y + 1, size: 13, weight: 700, fill: theme.onGold });
+		let bottom = fig.paragraph(leg.step.text, { x: 30, y: y + 2, size: 19, weight: 600, max: W - 30 });
+		bottom = fig.paragraph(leg.step.reading, { x: 30, y: bottom + 21, size: 14, fill: theme.muted, max: W - 30 });
+		bottom = fig.paragraph(leg.step.meaning, { x: 30, y: bottom + 19, size: 14, weight: 600, max: W - 30 });
+		y = bottom + 34;
+	});
+	fig.text(`${goal.reading}: ${goal.meaning}`, { x: 30, y: y - 6, size: 14, fill: theme.muted, anchor: 'start', max: W - 30 });
+	fig.height = y;
+}
+
+const TYPES = { signs, tones, segments, lookalikes, joining, 'two-scripts': twoScripts, 'word-order': wordOrder, tiers, dialogue, route };
 
 function build(slug, env) {
 	const dir = path.join(ROOT, 'languages', slug, 'figures');

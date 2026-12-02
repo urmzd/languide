@@ -305,6 +305,8 @@ What an Iranian reader would change: مجلس becomes جلسه, حسابات bec
 
 ## Phone and Video Calls
 
+![A phone call, each turn in Cyrillic and in Persian script: the assistant says Ӯ ҳозир дар ин ҷо нест, you say Лутфан, гӯед, ки ман занг задам, and the assistant asks Метавонед баъдтар занг занед?](../figures/dialogue-work.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | Hello? | Алло? | الو؟ | Allo? | Answering. Also лаббай. Same in Iran |

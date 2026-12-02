@@ -213,6 +213,8 @@ This chapter covers hotels, guesthouses, rented flats and a stay in a family hom
 
 Read the dialogue aloud in each script. A is a guest. B works at the reception.
 
+![A check-in in four turns, each in Cyrillic and in Persian script: the guest says Салом. Ман ба номи Саидов ҳуҷра банд кардаам., reception says Хуш омадед. Шиносномаатонро диҳед, лутфан., the guest asks Марҳамат. Наҳорӣ дохил аст?, and reception answers Ҳа, аз соати ҳафт то даҳ.](../figures/dialogue-hotel.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | A: Hello. I reserved a room in the name of Saidov. | Салом. Ман ба номи Саидов ҳуҷра банд кардаам. | سلام. من به نام سعیدوف حجره بند کرده ام. | Salom. Man ba nomi Saidov hujra band kardaam. |  |
