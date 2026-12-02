@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.0 (2026-12-02)
+
+### Features
+
+- **site**: website for languide.urmzd.com, with figures (#20) ([9607103](https://github.com/urmzd/languide/commit/9607103f89e4a7cb970f3b646a9cf4f460e06ec9))
+
+[Full Changelog](https://github.com/urmzd/languide/compare/v0.8.0...v0.9.0)
+
+
 ## 0.8.0 (2026-12-01)
 
 ### Features
