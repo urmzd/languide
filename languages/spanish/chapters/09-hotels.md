@@ -116,6 +116,8 @@
 
 ## Room Vocabulary
 
+![Six room words as sign plates: llave key, baño bathroom, ducha shower, balcón balcony, ventana window and cama bed.](../figures/room-signs.svg)
+
 | English | Spanish | Pronunciation |
 |---------|---------|---------------|
 | key | llave | YAH-beh |

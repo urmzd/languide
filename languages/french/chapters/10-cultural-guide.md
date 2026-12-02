@@ -105,6 +105,8 @@ In France and in Quebec, every interaction starts with a greeting. A question wi
 
 ## Conversation Style
 
+![One compliment said two ways: "Tu parles bien français" in Quebec and "Vous parlez bien français" in France.](../figures/tiers-compliment.svg)
+
 | Topic | France | Quebec |
 |-------|--------|--------|
 | Directness | Debate and disagreement are normal in conversation | Speech is more consensual. Open disagreement is softer |

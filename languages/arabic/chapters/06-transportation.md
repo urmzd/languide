@@ -152,6 +152,8 @@ When you address a woman, من فضلك is min faḍliki and لو سمحت is la
 
 ### Phrases
 
+![A passport control exchange: the officer asks ما سبب الزيارة؟ (What is the reason for the visit?) and كم مدة الإقامة؟ (How long is the stay?), and you answer أنا هنا للعمل (I am here for work) and أسبوعان (two weeks).](../figures/dialogue-airport.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | Where is the departures hall? | أين صالة المغادرة؟ | ayna ṣālat al-mughādara? | Levantine: وين صالة المغادرة؟ (wēn ṣālit il-mughādara?) |

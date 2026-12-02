@@ -402,5 +402,22 @@
         "meaning": "I will call back"
       }
     ]
+  },
+  {
+    "name": "tiers-how-are-you",
+    "type": "tiers",
+    "meaning": "How are you?",
+    "items": [
+      {
+        "level": "Casual",
+        "text": "Как у тебя дела?",
+        "reading": "kak u tebyá delá"
+      },
+      {
+        "level": "Polite",
+        "text": "Как у вас дела?",
+        "reading": "kak u vas delá"
+      }
+    ]
   }
 ]

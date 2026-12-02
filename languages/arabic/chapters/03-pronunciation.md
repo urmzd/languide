@@ -193,6 +193,8 @@ The mark **shadda** (ّ) shows a doubled consonant. Hold the consonant for two b
 
 The article ال is written the same way before every noun. Before a **sun letter** you do not pronounce the l. You double the next consonant.
 
+![Two words with the article ال: الْقَمَر (al-qamar), "the moon", is a moon letter word and you say the l; الشَّمْس (ash-shams), "the sun", is a sun letter word and the l is not said.](../figures/sun-moon.svg)
+
 | Type | Arabic | Transliteration | Meaning |
 |------|--------|-----------------|---------|
 | Moon letter | الْقَمَر | al-qamar | the moon |

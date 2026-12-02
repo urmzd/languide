@@ -197,6 +197,8 @@ The traditional reply to praise is to deny it. Younger speakers also say 谢谢.
 
 ## Personal Questions
 
+![The question "How old are you?" said two ways: 你多大了？ casual, for peers, and 您多大年纪了？ very polite, for an elder.](../figures/tiers-how-old.svg)
+
 Questions about age, marriage, children, salary and rent are common and friendly. They show interest. You do not have to answer in detail.
 
 | English | Chinese | Pinyin | Notes |

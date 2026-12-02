@@ -23,6 +23,8 @@ Russian has two words for "you". **Ты** is for one person you are close to. **
 
 ### What Changes in the Sentence
 
+![The question "How are you?" said two ways: Как у тебя дела? casual, with ты, and Как у вас дела? polite, with вы.](../figures/tiers-how-are-you.svg)
+
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|
 | How are you? (casual) | Как у тебя дела? | kak u tebyá delá | Casual, ты |

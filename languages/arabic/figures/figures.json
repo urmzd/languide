@@ -284,5 +284,72 @@
         "reading": "kayfa ḥāl ḥaḍratika yā duktūr?"
       }
     ]
+  },
+  {
+    "name": "dialogue-airport",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Officer",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "A",
+        "text": "ما سبب الزيارة؟",
+        "reading": "mā sabab az-ziyāra?",
+        "meaning": "What is the reason for the visit?"
+      },
+      {
+        "who": "B",
+        "text": "أنا هنا للعمل",
+        "reading": "anā hunā lil-ʿamal",
+        "meaning": "I am here for work"
+      },
+      {
+        "who": "A",
+        "text": "كم مدة الإقامة؟",
+        "reading": "kam muddat al-iqāma?",
+        "meaning": "How long is the stay?"
+      },
+      {
+        "who": "B",
+        "text": "أسبوعان",
+        "reading": "usbūʿān",
+        "meaning": "two weeks"
+      }
+    ]
+  },
+  {
+    "name": "sun-moon",
+    "type": "segments",
+    "sentence": [
+      {
+        "text": "الشَّمْس",
+        "style": "highlight"
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "الْقَمَر",
+        "style": "accent"
+      }
+    ],
+    "reading": "al-qamar, ash-shams",
+    "meaning": "the moon, the sun",
+    "legend": [
+      {
+        "sample": "الْقَمَر",
+        "style": "accent",
+        "name": "Moon letter",
+        "use": "say the l"
+      },
+      {
+        "sample": "الشَّمْس",
+        "style": "highlight",
+        "name": "Sun letter",
+        "use": "no l: double the next consonant"
+      }
+    ]
   }
 ]

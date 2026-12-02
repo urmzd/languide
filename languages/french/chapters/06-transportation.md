@@ -69,6 +69,8 @@ This chapter covers tickets, trains, the metro, buses, taxis, airports and drivi
 
 ## On the Train, Metro and Bus
 
+![A bus exchange: you ask Le bus passe à quelle fréquence?, the driver answers Il y a un bus toutes les dix minutes, and you ask Je peux payer à bord?](../figures/dialogue-bus.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | Is this seat free? | Cette place est libre? | set plass eh leebr | Any register |
