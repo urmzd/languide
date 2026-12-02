@@ -375,5 +375,27 @@
         "reading": "Yoyaku o onegai shitai no desu ga"
       }
     ]
+  },
+  {
+    "name": "bows",
+    "type": "tiers",
+    "meaning": "Bowing (お辞儀, Ojigi)",
+    "items": [
+      {
+        "level": "Light, 15°",
+        "text": "会釈",
+        "reading": "Eshaku: casual greetings, about 1 second"
+      },
+      {
+        "level": "Medium, 30°",
+        "text": "敬礼",
+        "reading": "Keirei: the standard greeting, 2-3 seconds"
+      },
+      {
+        "level": "Deep, 45°",
+        "text": "最敬礼",
+        "reading": "Saikeirei: deep apology, 3+ seconds"
+      }
+    ]
   }
 ]
