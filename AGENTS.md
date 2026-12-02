@@ -12,11 +12,15 @@ Guides: Arabic, French, Japanese, Mandarin, Russian, Spanish, and Tajik and Pers
 
 ```
 languages/<slug>/chapters/   — numbered markdown chapters (00-cover.md … 11-work-and-business.md)
+languages/<slug>/guide.json  — title, script, varieties, and which language tag each script gets on the website
+languages/<slug>/figures/    — figures.json (the data) and the SVG figures drawn from it
 languages/<slug>/spec.md     — detailed content specification for that language
 agents/system-prompt.md      — prompt for generating new language guides
 agents/checklist.md          — quality checklist for guide content
 paths/<slug>/                — staged learning path: path.tsv and README.md
 scripts/build-guide.sh       — shell script for assembling chapters into PDFs
+scripts/build-figures.mjs    — draws each guide's figures for a light and a dark surface
+site/                        — the website at languide.urmzd.com (Astro and Starlight); see site/README.md
 scripts/rtl.lua              — Pandoc filter that sets Arabic-script text right to left
 scripts/tables.lua           — Pandoc filter that sizes table columns from their content
 templates/tourism-guide.tex  — LaTeX template for PDF styling
@@ -32,6 +36,8 @@ skills/                      — Claude Code skills for automating guide creatio
 - **Pattern phrases**: Use `[brackets]` for customizable slots (e.g., `[thing] please`)
 - **Politeness tiers**: Casual / Polite / Very Polite for each phrase category
 - **No tourism tips**: Focus on how to communicate, not what to see
+- **Figures**: a figure uses only phrases that its chapter already has, copied exactly. Add the data to `languages/<slug>/figures/figures.json`, run `node scripts/build-figures.mjs <slug>`, commit both SVG files, and show the light file in the chapter with `![what the figure shows](../figures/<name>.svg)`. Never draw a figure by hand
+- **Website**: every page is generated from `languages/` and `paths/`. Do not write content in `site/`. It follows the urmzd.com appearance; `site/README.md` lists where each value comes from
 - **50+ phrases** per scenario chapter minimum
 
 ## Adding a New Language
@@ -50,7 +56,9 @@ To manually add a language:
 2. Optionally create `languages/<slug>/spec.md` with detailed content spec
 3. Validate against `agents/checklist.md`
 4. Add a path under `paths/<slug>/`
-5. Build with `./scripts/build-guide.sh <slug>`
+5. Add `languages/<slug>/guide.json` and a row in the README Languages table
+6. Add a `signs` figure, and a script or sound figure where one teaches (see README, Figures)
+7. Build with `./scripts/build-guide.sh <slug>`, then `pnpm test && pnpm build` in `site/`
 
 ## Building
 
@@ -70,4 +78,4 @@ Generates a complete communication-focused language guide. Creates all 12 chapte
 
 ## CI/CD
 
-On push to `main`, GitHub Actions builds all guides and creates a semantic release with PDF artifacts attached.
+On push to `main`, GitHub Actions builds all guides and creates a semantic release with PDF artifacts attached. The Pages workflow tests and builds `site/` on every pull request and deploys it to languide.urmzd.com from `main`.
