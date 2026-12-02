@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.11.0 (2026-12-02)
+
+### Features
+
+- **figures**: add figures to 13 more chapters (#22) ([7b6969a](https://github.com/urmzd/languide/commit/7b6969a1ae571bbe5115938a93909c8f8eb00cb8))
+
+[Full Changelog](https://github.com/urmzd/languide/compare/v0.10.0...v0.11.0)
+
+
 ## 0.10.0 (2026-12-02)
 
 ### Features
