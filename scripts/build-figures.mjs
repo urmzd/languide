@@ -100,7 +100,7 @@ const shapes = new Map();
 function shape(text, family, weight) {
 	const key = `${family}|${weight}|${text}`;
 	if (!shapes.has(key)) {
-		const glyphs = JSON.parse(tool('hb-shape', [path.join(FONT_DIR, FONTS[family].file), `--variations=wght=${weight}`, '--output-format=json', '--font-size=1000', text]));
+		const glyphs = JSON.parse(tool('hb-shape', [path.join(FONT_DIR, FONTS[family].file), `--variations=wght=${weight}`, '--output-format=json', '--font-size=1000', `--text=${text}`]));
 		shapes.set(key, glyphs);
 	}
 	return shapes.get(key);
@@ -261,8 +261,9 @@ function segments(fig, { sentence, reading, meaning, legend }) {
 		const fill = entry.style === 'accent' ? theme.green : entry.style === 'highlight' ? theme.onGold : theme.ink;
 		fig.text(entry.sample, { x, y, size, weight: 500, fill, anchor: 'start' });
 		if (entry.style === 'accent') fig.line([[x + 1, y + size * 0.3], [x + width - 1, y + size * 0.3]], { stroke: theme.green, width: 2.5 });
-		fig.text(entry.name, { x: 64, y: y - 2, size: 16, weight: 600, anchor: 'start' });
-		fig.text(entry.use, { x: 64 + fig.width(entry.name, 16, 600) + 10, y: y - 2, size: 15, fill: theme.muted, anchor: 'start' });
+		const nameX = Math.max(64, x + width + 16);
+		fig.text(entry.name, { x: nameX, y: y - 2, size: 16, weight: 600, anchor: 'start' });
+		fig.text(entry.use, { x: nameX + fig.width(entry.name, 16, 600) + 10, y: y - 2, size: 15, fill: theme.muted, anchor: 'start', max: W - nameX - fig.width(entry.name, 16, 600) - 10 });
 	});
 	fig.height = 164 + (legend.length - 1) * 40 + 14;
 }
@@ -378,9 +379,12 @@ function wordOrder(fig, { sentences, rtl = false, legend }) {
 			x += width + gap;
 		}
 		y += size * 1.9 + 44;
-		fig.text(sentence.reading, { x: W / 2, y, size: 16, fill: theme.muted, max: W });
-		fig.text(sentence.meaning, { x: W / 2, y: y + 24, size: 16, weight: 600, max: W });
-		y += 34;
+		if (sentence.reading) {
+			fig.text(sentence.reading, { x: W / 2, y, size: 16, fill: theme.muted, max: W });
+			y += 24;
+		}
+		fig.text(sentence.meaning, { x: W / 2, y, size: 16, weight: 600, max: W });
+		y += 10;
 	});
 	if (legend) {
 		fig.text(legend, { x: W / 2, y: y + 12, size: 14, fill: theme.muted, max: W });
@@ -404,7 +408,8 @@ function tiers(fig, { meaning, items }) {
 		}
 		fig.text(item.level, { x: 0, y: y + 46, size: 13, weight: 600, fill: theme.muted, anchor: 'start' });
 		const left = 92;
-		let bottom = fig.paragraph(item.text, { x: left, y: y + 30, size: 22, weight: 600, max: W - left });
+		const rtl = SCRIPT.arabic.test(item.text);
+		let bottom = fig.paragraph(item.text, { x: rtl ? W : left, y: y + 30, size: 22, weight: 600, anchor: rtl ? 'end' : 'start', max: W - left });
 		if (item.second) bottom = fig.paragraph(item.second, { x: W, y: bottom + 32, size: 22, weight: 500, anchor: 'end', max: W - left });
 		bottom = fig.paragraph(item.reading, { x: left, y: bottom + 24, size: 15, fill: theme.muted, max: W - left });
 		y = Math.max(bottom, y + 52) + 16;
@@ -430,7 +435,8 @@ function dialogue(fig, { speakers, turns }) {
 		y += 20;
 		// Lay the text out first, then put the bubble behind it at the height it took.
 		const behind = fig.parts.length;
-		let bottom = fig.paragraph(turn.text, { x: x + pad, y: y + pad + 18, size: 20, weight: 600, max: inner, leading: 1.3 });
+		const rtl = SCRIPT.arabic.test(turn.text);
+		let bottom = fig.paragraph(turn.text, { x: rtl ? x + bubble - pad : x + pad, y: y + pad + 18, size: 20, weight: 600, anchor: rtl ? 'end' : 'start', max: inner, leading: 1.3 });
 		if (turn.second) bottom = fig.paragraph(turn.second, { x: x + bubble - pad, y: bottom + 26, size: 20, weight: 500, anchor: 'end', max: inner, leading: 1.3 });
 		bottom = fig.paragraph(turn.reading, { x: x + pad, y: bottom + 22, size: 14, fill: theme.muted, max: inner, leading: 1.35 });
 		bottom = fig.paragraph(turn.meaning, { x: x + pad, y: bottom + 19, size: 14, weight: 600, max: inner, leading: 1.35 });

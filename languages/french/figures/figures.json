@@ -282,5 +282,39 @@
         "meaning": "Can you ask her to call me back?"
       }
     ]
+  },
+  {
+    "name": "dialogue-restaurant",
+    "type": "dialogue",
+    "speakers": {
+      "A": "You",
+      "B": "Waiter"
+    },
+    "turns": [
+      {
+        "who": "A",
+        "text": "Bonjour, une table pour deux, s'il vous plaît",
+        "reading": "bohn-zhoor ewn tahbl poor duh seel voo pleh",
+        "meaning": "Hello, a table for two, please"
+      },
+      {
+        "who": "A",
+        "text": "Qu'est-ce que vous recommandez?",
+        "reading": "kess kuh voo ruh-koh-mahn-day",
+        "meaning": "What do you recommend?"
+      },
+      {
+        "who": "A",
+        "text": "Comme plat, le poulet",
+        "reading": "kom plah luh poo-leh",
+        "meaning": "As a main course, the chicken"
+      },
+      {
+        "who": "B",
+        "text": "Quelle cuisson?",
+        "reading": "kel kwee-sohn",
+        "meaning": "How would you like it cooked?"
+      }
+    ]
   }
 ]
