@@ -355,5 +355,22 @@
         "meaning": "I will call again later"
       }
     ]
+  },
+  {
+    "name": "tiers-how-old",
+    "type": "tiers",
+    "meaning": "How old are you?",
+    "items": [
+      {
+        "level": "Casual",
+        "text": "你多大了？",
+        "reading": "Nǐ duō dà le?"
+      },
+      {
+        "level": "Very polite",
+        "text": "您多大年纪了？",
+        "reading": "Nín duō dà niánjì le?"
+      }
+    ]
   }
 ]

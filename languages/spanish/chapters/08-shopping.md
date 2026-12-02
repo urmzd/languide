@@ -90,6 +90,8 @@
 
 ## Payment
 
+![A payment exchange: you say Pago con tarjeta, and the cashier says Introduzca su PIN and Firme aquí.](../figures/dialogue-payment.svg)
+
 | English | Spanish | Pronunciation | Notes |
 |---------|---------|---------------|-------|
 | Where do I pay? | ¿Dónde pago? | DOHN-deh PAH-goh | |

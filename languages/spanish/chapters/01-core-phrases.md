@@ -144,6 +144,8 @@ These reusable patterns let you express many ideas by swapping words in the slot
 
 ### Requesting Assistance
 
+![The question "Can you help me?" said two ways: ¿Me puedes ayudar? casual and ¿Puede ayudarme? polite.](../figures/tiers-help.svg)
+
 | English | Spanish | Pronunciation | Formality |
 |---------|---------|---------------|-----------|
 | Can you help me? | ¿Puede ayudarme? | PWEH-deh ah-yoo-DAHR-meh | Formal |

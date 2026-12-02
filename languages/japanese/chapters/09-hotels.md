@@ -384,6 +384,8 @@
 
 #### "I'd like to make a reservation"
 
+![The phrase "I'd like to make a reservation" at three levels: 予約したい casual, 予約したいのですが polite, and 予約をお願いしたいのですが very polite.](../figures/tiers-reservation.svg)
+
 | Politeness | Japanese | Romaji | Tokyo | Osaka | Kyoto | Notes |
 |------------|----------|--------|-------|-------|-------|-------|
 | Casual | 予約したい | Yoyaku shitai | △ | ○ | × | Friends booking together |

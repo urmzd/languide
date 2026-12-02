@@ -311,5 +311,69 @@
         "meaning": "Goodbye"
       }
     ]
+  },
+  {
+    "name": "train-types",
+    "type": "signs",
+    "items": [
+      {
+        "text": "各駅停車",
+        "reading": "Kakueki teisha",
+        "meaning": "Slowest",
+        "kind": "info"
+      },
+      {
+        "text": "普通",
+        "reading": "Futsū",
+        "meaning": "Slow",
+        "kind": "info"
+      },
+      {
+        "text": "快速",
+        "reading": "Kaisoku",
+        "meaning": "Medium",
+        "kind": "info"
+      },
+      {
+        "text": "急行",
+        "reading": "Kyūkō",
+        "meaning": "Fast",
+        "kind": "info"
+      },
+      {
+        "text": "特急",
+        "reading": "Tokkyū",
+        "meaning": "Very fast",
+        "kind": "info"
+      },
+      {
+        "text": "新幹線",
+        "reading": "Shinkansen",
+        "meaning": "Bullet train",
+        "kind": "way"
+      }
+    ]
+  },
+  {
+    "name": "tiers-reservation",
+    "type": "tiers",
+    "meaning": "I'd like to make a reservation",
+    "items": [
+      {
+        "level": "Casual",
+        "text": "予約したい",
+        "reading": "Yoyaku shitai"
+      },
+      {
+        "level": "Polite",
+        "text": "予約したいのですが",
+        "reading": "Yoyaku shitai no desu ga"
+      },
+      {
+        "level": "Very polite",
+        "text": "予約をお願いしたいのですが",
+        "reading": "Yoyaku o onegai shitai no desu ga"
+      }
+    ]
   }
 ]

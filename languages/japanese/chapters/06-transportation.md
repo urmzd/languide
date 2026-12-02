@@ -313,6 +313,8 @@ Answer: Always yes. Don't worry about fare, IC card auto-calculates.
 
 ### Train Speed Categories
 
+![Six train types as sign plates, from slowest to fastest: 各駅停車 Kakueki teisha, 普通 Futsū, 快速 Kaisoku, 急行 Kyūkō, 特急 Tokkyū and 新幹線 Shinkansen, the bullet train, in green.](../figures/train-types.svg)
+
 | Japanese | Romaji | Speed | Stops | Extra Fee? | When to Use |
 |----------|--------|-------|-------|------------|-------------|
 | 各駅停車 | Kakueki teisha | Slowest | Every station | No | Short distances, nearby stations |

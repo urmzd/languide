@@ -386,5 +386,43 @@
         "meaning": "Can you call later?"
       }
     ]
+  },
+  {
+    "name": "forms-of-address",
+    "type": "two-scripts",
+    "left": {
+      "name": "Tajik, Cyrillic",
+      "direction": "ltr"
+    },
+    "right": {
+      "name": "Persian script",
+      "direction": "rtl"
+    },
+    "rows": [
+      {
+        "left": "муаллим",
+        "right": "معلم",
+        "reading": "muallim",
+        "meaning": "teacher"
+      },
+      {
+        "left": "ҷаноб",
+        "right": "جناب",
+        "reading": "janob",
+        "meaning": "Mr, sir"
+      },
+      {
+        "left": "хонум",
+        "right": "خانم",
+        "reading": "khonum",
+        "meaning": "Ms, madam"
+      },
+      {
+        "left": "муҳтарам",
+        "right": "محترم",
+        "reading": "muhtaram",
+        "meaning": "respected"
+      }
+    ]
   }
 ]

@@ -316,5 +316,50 @@
         "meaning": "How would you like it cooked?"
       }
     ]
+  },
+  {
+    "name": "dialogue-bus",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Driver",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "B",
+        "text": "Le bus passe à quelle fréquence?",
+        "reading": "luh bewss pass ah kel fray-kahnss",
+        "meaning": "How often does the bus come?"
+      },
+      {
+        "who": "A",
+        "text": "Il y a un bus toutes les dix minutes",
+        "reading": "eel yah ehn bewss toot lay dee mee-newt",
+        "meaning": "There is a bus every ten minutes"
+      },
+      {
+        "who": "B",
+        "text": "Je peux payer à bord?",
+        "reading": "zhuh puh pay-yay ah bor",
+        "meaning": "Can I pay on board?"
+      }
+    ]
+  },
+  {
+    "name": "tiers-compliment",
+    "type": "tiers",
+    "meaning": "Compliments on your French",
+    "items": [
+      {
+        "level": "Tu (Quebec)",
+        "text": "\"Tu parles bien français\"",
+        "reading": ""
+      },
+      {
+        "level": "Vous (France)",
+        "text": "\"Vous parlez bien français\"",
+        "reading": ""
+      }
+    ]
   }
 ]

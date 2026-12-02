@@ -126,6 +126,8 @@
 
 ## Airport
 
+![Six airport words as sign plates: llegadas arrivals and salidas departures in green, aduana customs in yellow, and embarque boarding, terminal and vuelo flight in black.](../figures/airport-signs.svg)
+
 | English | Spanish | Pronunciation | Notes |
 |---------|---------|---------------|-------|
 | airport | aeropuerto | ah-eh-roh-PWEHR-toh | |

@@ -186,6 +186,8 @@ Rules:
 
 Tajiks address people by a family word, not by "Mr" and "Ms". Use the word that fits the age of the person.
 
+![Four forms of address in Cyrillic and in Persian script: муаллим and معلم for teacher, ҷаноб and جناب for Mr, sir, хонум and خانم for Ms, madam, and муҳтарам and محترم for respected.](../figures/forms-of-address.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | older brother, a man a little older than you | ака | اکه | aka | From Uzbek. Iran: آقا (āghā) |

@@ -187,5 +187,134 @@
         "meaning": "One moment, please"
       }
     ]
+  },
+  {
+    "name": "airport-signs",
+    "type": "signs",
+    "items": [
+      {
+        "text": "llegadas",
+        "reading": "yeh-GAH-dahs",
+        "meaning": "arrivals",
+        "kind": "way"
+      },
+      {
+        "text": "salidas",
+        "reading": "sah-LEE-dahs",
+        "meaning": "departures",
+        "kind": "way"
+      },
+      {
+        "text": "embarque",
+        "reading": "ehm-BAHR-keh",
+        "meaning": "boarding",
+        "kind": "info"
+      },
+      {
+        "text": "aduana",
+        "reading": "ah-DWAH-nah",
+        "meaning": "customs",
+        "kind": "warn"
+      },
+      {
+        "text": "terminal",
+        "reading": "tehr-mee-NAHL",
+        "meaning": "terminal",
+        "kind": "info"
+      },
+      {
+        "text": "vuelo",
+        "reading": "BWEH-loh",
+        "meaning": "flight",
+        "kind": "info"
+      }
+    ]
+  },
+  {
+    "name": "tiers-help",
+    "type": "tiers",
+    "meaning": "Can you help me?",
+    "items": [
+      {
+        "level": "Casual",
+        "text": "¿Me puedes ayudar?",
+        "reading": "meh PWEH-dehs ah-yoo-DAHR"
+      },
+      {
+        "level": "Polite",
+        "text": "¿Puede ayudarme?",
+        "reading": "PWEH-deh ah-yoo-DAHR-meh"
+      }
+    ]
+  },
+  {
+    "name": "dialogue-payment",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Cashier",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "B",
+        "text": "Pago con tarjeta",
+        "reading": "PAH-goh kon tahr-HEH-tah",
+        "meaning": "I'll pay by card"
+      },
+      {
+        "who": "A",
+        "text": "Introduzca su PIN",
+        "reading": "een-troh-DOOS-kah soo peen",
+        "meaning": "Enter your PIN"
+      },
+      {
+        "who": "A",
+        "text": "Firme aquí",
+        "reading": "FEER-meh ah-KEE",
+        "meaning": "Sign here"
+      }
+    ]
+  },
+  {
+    "name": "room-signs",
+    "type": "signs",
+    "items": [
+      {
+        "text": "llave",
+        "reading": "YAH-beh",
+        "meaning": "key",
+        "kind": "info"
+      },
+      {
+        "text": "baño",
+        "reading": "BAH-nyoh",
+        "meaning": "bathroom",
+        "kind": "info"
+      },
+      {
+        "text": "ducha",
+        "reading": "DOO-chah",
+        "meaning": "shower",
+        "kind": "info"
+      },
+      {
+        "text": "balcón",
+        "reading": "bahl-KOHN",
+        "meaning": "balcony",
+        "kind": "info"
+      },
+      {
+        "text": "ventana",
+        "reading": "behn-TAH-nah",
+        "meaning": "window",
+        "kind": "info"
+      },
+      {
+        "text": "cama",
+        "reading": "KAH-mah",
+        "meaning": "bed",
+        "kind": "info"
+      }
+    ]
   }
 ]
