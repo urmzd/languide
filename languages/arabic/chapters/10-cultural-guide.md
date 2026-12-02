@@ -219,6 +219,8 @@ The normal polite address is **title plus first name**, not title plus family na
 
 ### The Politeness Tiers and Titles
 
+![The greeting كيف حالك at three levels of address: كيف حالك يا سمير؟ casual, كيف حالك يا أستاذ سمير؟ polite, and كيف حال حضرتك يا دكتور؟ very polite, with the transliteration under each.](../figures/address-tiers.svg)
+
 | Tier | Address | Example | Transliteration |
 |------|---------|---------|-----------------|
 | Casual | First name, أنت | كيف حالك يا سمير؟ | kayfa ḥāluka yā samīr? |

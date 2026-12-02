@@ -41,6 +41,8 @@ When you address a woman, من فضلك is min faḍliki and لو سمحت is la
 
 ### Step 2: Ordering
 
+![A drinks order: you say قائمة الطعام من فضلك, the waiter asks ماذا تريد أن تشرب؟, and you answer ماء من فضلك.](../figures/dialogue-restaurant.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | The menu, please | قائمة الطعام من فضلك | qāʾimat aṭ-ṭaʿām min faḍlika | Levantine: المنيو لو سمحت (il-menyū law samaḥt) |

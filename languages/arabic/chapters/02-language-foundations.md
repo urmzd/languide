@@ -8,6 +8,8 @@ This chapter gives the grammar that you need to build your own sentences. The ba
 
 Five facts make Arabic sentences easy to start.
 
+![Two sentences that mean the manager arrived, read from right to left: وصل المدير with the verb first, and المدير وصل with the subject first.](../figures/word-order.svg)
+
 - The present tense has **no verb "to be"**. "I am a student" is "I student".
 - There is **no word for "a" or "an"**. A noun without "the" is indefinite.
 - The **adjective follows the noun** and agrees with it.

@@ -91,6 +91,8 @@ Colours follow the noun. Most basic colours have a special feminine form.
 
 In a traditional market, people expect you to bargain. In a shopping centre and a supermarket, the price is fixed.
 
+![A price exchange: you ask بكم هذا؟, the seller says السعر ثابت, and you answer حسنا، اتفقنا.](../figures/dialogue-shop.svg)
+
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|
 | How much is this? | بكم هذا؟ | bi-kam hādhā? | Levantine: قديش هاد؟ (ʾaddēsh hād?) |
