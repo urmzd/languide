@@ -1,0 +1,21 @@
+---
+import library from '../generated/library.json';
+const PDF_ICON = 'M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4|m7 10 5 5 5-5|M12 15V3';
+---
+<div class="shelf">
+  <p class="library-intro">Phrase guides for real conversations. Pick a language and follow its path in 30-minute sessions.</p>
+  <ol class="book-list">
+    {library.guides.map((guide) => (
+      <li class="book">
+        <a class="book-link" href={guide.href}>
+          <span class="book-title">{guide.title}</span>
+          <span class="book-description">{guide.varieties}</span>
+        </a>
+        <div class="book-meta">
+          <span>Script: {guide.script}</span>
+          <a href={guide.pdf} aria-label={`Download the ${guide.title} guide as a PDF`}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{PDF_ICON.split('|').map((d) => <path d={d}></path>)}</svg>PDF</a>
+        </div>
+      </li>
+    ))}
+  </ol>
+</div>
