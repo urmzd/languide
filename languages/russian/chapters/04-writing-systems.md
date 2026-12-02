@@ -48,6 +48,8 @@ Six letters are false friends. They look like Latin letters, but they stand for 
 | "MOCKBA" | Москва | Moskvá | Moscow |
 | "COK" | сок | sok | juice |
 
+![The six false friends with their sounds: В is v, Н is n, Р is r, С is s, У is u and Х is kh. Below, the word РЕСТОРАН with its false friends marked reads restorán.](../figures/false-friends.svg)
+
 ---
 
 ## Group 3: New Shapes
@@ -160,6 +162,8 @@ Italic print and handwriting use shapes that differ from the upright print lette
 Signs use capital letters. This section shows signs in capitals and other words in lowercase.
 
 ### Signs and Notices
+
+![Six signs: ВХОД entrance and ВЫХОД exit in green, ТУАЛЕТ toilet and КАССА cash desk in black, НЕ КУРИТЬ no smoking and ОСТОРОЖНО caution in yellow.](../figures/signs.svg)
 
 | English | Russian | Transliteration | Notes |
 |---------|---------|-----------------|-------|

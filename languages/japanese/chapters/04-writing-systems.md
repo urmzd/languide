@@ -975,6 +975,8 @@ I drink coffee.
 みます = hiragana (polite ending)
 ```
 
+![The sentence 私はコーヒーを飲みます with each part marked by script: 私 and 飲 are kanji, コーヒー is katakana, and は, を and みます are hiragana.](../figures/three-scripts.svg)
+
 ### 2. Common Patterns to Recognize
 
 **Station signs pattern:**
@@ -1115,6 +1117,10 @@ Look for:
 - 営業中 (eigyouchuu) = Open
 - 準備中 (junbichuu) = Preparing
 - 定休日 (teikyuubi) = Regular holiday
+
+
+![Six signs: 入口 entrance, 出口 exit and 非常口 emergency exit in green, and 営業中 open, 準備中 preparing and 定休日 regular holiday in black.](../figures/signs.svg)
+
 
 ### 5. App Recommendations
 

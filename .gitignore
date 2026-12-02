@@ -30,3 +30,7 @@ missfont.log.claude/
 .env.*
 .DS_Store
 .idea/
+
+# Fonts for scripts/build-figures.mjs, and worktrees
+.cache/
+.worktrees/

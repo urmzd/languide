@@ -1,0 +1,26 @@
+[
+  {
+    "name": "tones",
+    "type": "tones",
+    "low": "low",
+    "high": "high",
+    "items": [
+      { "name": "First", "example": "妈 mā", "pitch": [5, 5] },
+      { "name": "Second", "example": "麻 má", "pitch": [3, 5] },
+      { "name": "Third", "example": "马 mǎ", "pitch": [2, 1, 4], "dashedFrom": 1 },
+      { "name": "Fourth", "example": "骂 mà", "pitch": [5, 1] }
+    ]
+  },
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "入口", "reading": "rùkǒu", "meaning": "Entrance", "kind": "way" },
+      { "text": "出口", "reading": "chūkǒu", "meaning": "Exit", "kind": "way" },
+      { "text": "洗手间", "reading": "xǐshǒujiān", "meaning": "Restroom", "kind": "info" },
+      { "text": "售票处", "reading": "shòupiàochù", "meaning": "Ticket office", "kind": "info" },
+      { "text": "禁止吸烟", "reading": "jìnzhǐ xīyān", "meaning": "No smoking", "kind": "warn" },
+      { "text": "小心地滑", "reading": "xiǎoxīn dì huá", "meaning": "Caution: wet floor", "kind": "warn" }
+    ]
+  }
+]

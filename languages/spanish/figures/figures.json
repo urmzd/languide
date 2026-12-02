@@ -1,0 +1,14 @@
+[
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "ENTRADA", "meaning": "Entrance", "kind": "way" },
+      { "text": "SALIDA", "meaning": "Exit", "kind": "way" },
+      { "text": "CAJA", "meaning": "Checkout / Cash register", "kind": "info" },
+      { "text": "OBRAS", "meaning": "Construction", "kind": "info" },
+      { "text": "NO FUMAR", "meaning": "No Smoking", "kind": "warn" },
+      { "text": "PELIGRO", "meaning": "Danger", "kind": "warn" }
+    ]
+  }
+]

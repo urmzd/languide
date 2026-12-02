@@ -243,6 +243,8 @@ French uses fewer capital letters than English.
 
 ## Reading Signs
 
+![Six signs: Entrée and Sortie in green, Toilettes and Accueil in black, Défense de fumer and Danger in yellow.](../figures/signs.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | Entrance | Entrée | ahn-tray | Also "starter" on a menu |

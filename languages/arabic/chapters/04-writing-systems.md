@@ -89,6 +89,8 @@ Six letters connect to the letter before them, but never to the letter after the
 | مُدِير | mudīr | manager | م connects to د. Then د stops. ي connects to ر |
 | مَشْرُوع | mashrūʿ | project | ر and و break the word into three parts |
 
+![The word مدير, read from right to left, with one bracket under the joined letters م and د and a second bracket under the joined letters ي and ر. There is a gap after د.](../figures/joining.svg)
+
 ### Each Letter in a Real Word
 
 | Letter | Word | Transliteration | Meaning |
@@ -275,6 +277,8 @@ Dates are written day, month, year.
 These words have no vowel marks. Read the Arabic first. Then check the transliteration.
 
 ### Signs and Places
+
+![Six signs: مدخل entrance and مخرج exit in green, دورات المياه toilets and استقبال reception in black, ممنوع التدخين no smoking and خطر danger in yellow.](../figures/signs.svg)
 
 | English | Arabic | Transliteration | Notes |
 |---------|--------|-----------------|-------|

@@ -1,0 +1,33 @@
+[
+  {
+    "name": "three-scripts",
+    "type": "segments",
+    "sentence": [
+      { "text": "私", "style": "accent" },
+      { "text": "は" },
+      { "text": "コーヒー", "style": "highlight" },
+      { "text": "を" },
+      { "text": "飲", "style": "accent" },
+      { "text": "みます。" }
+    ],
+    "reading": "Watashi wa koohii o nomimasu.",
+    "meaning": "I drink coffee.",
+    "legend": [
+      { "sample": "私", "style": "accent", "name": "Kanji", "use": "content words, meaning" },
+      { "sample": "は", "name": "Hiragana", "use": "grammar, native words" },
+      { "sample": "コ", "style": "highlight", "name": "Katakana", "use": "foreign words, emphasis" }
+    ]
+  },
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "入口", "reading": "iriguchi", "meaning": "Entrance", "kind": "way" },
+      { "text": "出口", "reading": "deguchi", "meaning": "Exit", "kind": "way" },
+      { "text": "非常口", "reading": "hijouguchi", "meaning": "Emergency exit", "kind": "way" },
+      { "text": "営業中", "reading": "eigyouchuu", "meaning": "Open", "kind": "info" },
+      { "text": "準備中", "reading": "junbichuu", "meaning": "Preparing", "kind": "info" },
+      { "text": "定休日", "reading": "teikyuubi", "meaning": "Regular holiday", "kind": "info" }
+    ]
+  }
+]
