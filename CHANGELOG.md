@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.12.0 (2026-12-02)
+
+### Features
+
+- **figures**: bowing levels and emergency numbers (#23) ([4671bab](https://github.com/urmzd/languide/commit/4671babd7e8a434ed371ebeacaab144caa7884ad))
+
+[Full Changelog](https://github.com/urmzd/languide/compare/v0.11.0...v0.12.0)
+
+
 ## 0.11.0 (2026-12-02)
 
 ### Features
