@@ -225,6 +225,8 @@ This chapter covers the bazaar, shops, clothes, payment and returns. Bargaining 
 
 Read the dialogue aloud in each script. A is a buyer. B is a seller.
 
+![A market exchange in four turns, each in Cyrillic and in Persian script: Салом. Харбуза чанд пул аст?, Як кило панҷ сомонӣ. Бисёр ширин аст., Нағз. Арзонтар намешавад?, and Барои шумо чор сомонӣ.](../figures/dialogue-shop.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | A: Hello. How much is the melon? | Салом. Харбуза чанд пул аст? | سلام. خربزه چند پول است؟ | Salom. Kharbuza chand pul ast? |  |

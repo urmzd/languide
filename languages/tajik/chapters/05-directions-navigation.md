@@ -44,6 +44,8 @@ One word needs care. In Tajik **рост** means "straight" and also "right". In
 
 ### Movement
 
+![A route on a street grid in three legs: Рост равед go straight, Ба тарафи рост гардед turn right, Ба тарафи чап гардед turn left, ending with Ҳамин ҷо истед, stop here.](../figures/route.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | Go straight | Рост равед | راست روید | Rost raved | Iran: مستقیم بروید (mostaghim beravid) |
