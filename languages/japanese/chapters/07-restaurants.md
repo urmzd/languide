@@ -117,6 +117,8 @@
 
 ## Understanding Staff Greetings
 
+![A short exchange at the restaurant door: the staff say 少々お待ちください, you ask どのくらい待ちますか, the staff say こちらへどうぞ, and you ask メニューをください.](../figures/dialogue-restaurant.svg)
+
 | What Staff Says | Japanese | Romaji | Response Needed? |
 |-----------------|----------|--------|------------------|
 | 🎯 **MOST COMMON** | **いらっしゃいませ** | **irasshaimase** | **NO - just nod/smile** |

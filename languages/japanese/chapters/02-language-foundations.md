@@ -375,6 +375,8 @@
 
 ## SENTENCE PATTERNS (PLUG-AND-PLAY)
 
+![Two sentences as rows of word boxes: 7時に出ます, where 7時 is the time, に is the particle and 出ます is the verb, and 写真を撮りたいです, where を marks 写真 and the verb comes last.](../figures/word-order.svg)
+
 ### Pattern 1: [Noun] は [Noun/Adjective] です
 **Template:** `[Subject] は [Description] です`
 **Example:** これはおいしいです (kore wa oishii desu) = This is tasty

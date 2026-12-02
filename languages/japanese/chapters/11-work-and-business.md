@@ -215,6 +215,8 @@ A Japanese business email follows a fixed order. Keep each part on its own line.
 
 ## Phone and Video Calls
 
+![A phone call: the assistant says ただいま席を外しております, you say 後ほどかけ直します, and the assistant says 失礼いたします.](../figures/dialogue-work.svg)
+
 | English | Japanese | Romaji | Notes |
 |---------|----------|--------|-------|
 | Thank you for calling. This is [company] | お電話ありがとうございます。[会社]でございます | odenwa arigatō gozaimasu. [kaisha] de gozaimasu | Answering a company line |

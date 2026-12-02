@@ -726,6 +726,8 @@
 
 ### Staff Interaction
 
+![A short exchange at the till: you say これを買います, the clerk asks お会計よろしいですか, you ask クレジットカードは使えますか, and the clerk says ありがとうございました.](../figures/dialogue-shop.svg)
+
 **Common staff phrases** (you'll hear):
 - いらっしゃいませ (irasshaimase) - Welcome! (no need to respond)
 - 何かお探しですか (nanika o-sagashi desu ka) - Looking for something?
