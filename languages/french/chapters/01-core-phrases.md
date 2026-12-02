@@ -63,6 +63,8 @@ These reusable patterns let you express many ideas. Swap the words in the slots 
 
 The same request changes with the person you speak to.
 
+![The request "Can you help me?" at three levels: Tu peux m'aider? casual, Vous pouvez m'aider? polite, and Pourriez-vous m'aider, s'il vous plaît? very polite, with the pronunciation under each.](../figures/tiers.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | Can you help me? | Tu peux m'aider? | tew puh may-day | Casual |

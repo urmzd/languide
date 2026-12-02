@@ -8,6 +8,8 @@ This chapter gives the grammar you need to build your own sentences. Each sectio
 
 French follows **Subject-Verb-Object** order, like English. Unlike Spanish or Italian, French always needs a subject pronoun.
 
+![Two sentences as rows of word boxes: Je parle français with subject, verb and object, and Je le vois, where the object pronoun le stands before the verb.](../figures/word-order.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | I speak French | Je parle français | zhuh parl frahn-seh | Subject pronoun is required |

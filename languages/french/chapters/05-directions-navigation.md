@@ -48,6 +48,8 @@ This chapter covers asking the way, understanding the answer, and finding a room
 
 ### Understanding the Answer
 
+![A route on a street grid in three legs: Continuez tout droit go straight on, Tournez à droite turn right, Tournez à gauche turn left, ending Au bout de la rue, at the end of the street.](../figures/route.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | On the left | À gauche | ah gohsh | Direction |

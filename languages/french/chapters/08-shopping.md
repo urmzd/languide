@@ -23,6 +23,8 @@ This chapter covers shops, clothes, prices, payment, returns, groceries, the pha
 
 ## Entering and Browsing
 
+![A shop exchange: you say Bonjour, the clerk asks Je peux vous aider?, and you answer Oui, je cherche un cadeau.](../figures/dialogue-shop.svg)
+
 | English | French | Pronunciation | Notes |
 |---------|--------|---------------|-------|
 | Hello | Bonjour | bohn-zhoor | Required when you enter a small shop |
