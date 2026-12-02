@@ -12,6 +12,8 @@ Mandarin follows **Subject, Verb, Object** order, the same as English. The large
 
 **Subject + Time + Place + Verb + Object**
 
+![Two sentences as rows of word boxes: 我 明天 去 北京, and 我 明天 在家 工作. The time and place boxes stand before the verb.](../figures/word-order.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | I drink tea | 我喝茶 | Wǒ hē chá | Subject, verb, object |

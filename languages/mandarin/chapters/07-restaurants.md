@@ -30,6 +30,8 @@ This chapter follows a meal from arrival to payment, then covers dietary needs, 
 
 ### Step 1: Arriving and Getting a Table
 
+![A short exchange at the door: the host asks 你好，几位？, you answer 两位, the host says 请先取号, and you ask 要等多久？](../figures/dialogue-table.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | Hello, how many people? | 你好，几位？ | Nǐ hǎo, jǐ wèi? | You will hear this at the door |

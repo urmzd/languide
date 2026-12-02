@@ -369,6 +369,8 @@ In mainland phone numbers, the digit 1 is read yāo, not yī.
 
 The same request changes with the listener. The words carry the politeness, because the verb does not change form.
 
+![The request "help me" at three levels: 帮我一下 casual, 请帮我一下 polite, and 麻烦您帮我一下，好吗？ very polite, with pinyin under each.](../figures/tiers.svg)
+
 | Tier | Markers | Use with | Example |
 |------|---------|----------|---------|
 | Casual | 你, short sentences, 吧 | Friends, peers, younger people | 帮我一下 (Bāng wǒ yíxià) = Help me out |

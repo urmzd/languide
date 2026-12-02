@@ -76,6 +76,8 @@ Always open with a polite word before you ask a stranger.
 
 ## Directions You Will Hear
 
+![A route on a street grid in three legs: 一直走 go straight, 到路口右转 turn right at the intersection, 第二个路口左转 turn left at the second intersection, ending at 地铁站, the subway station.](../figures/route.svg)
+
 ### Movement
 
 | English | Chinese | Pinyin | Notes |
