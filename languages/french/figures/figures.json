@@ -1,0 +1,14 @@
+[
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "Entrée", "reading": "ahn-tray", "meaning": "Entrance", "kind": "way" },
+      { "text": "Sortie", "reading": "sor-tee", "meaning": "Exit", "kind": "way" },
+      { "text": "Toilettes", "reading": "twah-let", "meaning": "Toilets", "kind": "info" },
+      { "text": "Accueil", "reading": "ah-kuhy", "meaning": "Reception", "kind": "info" },
+      { "text": "Défense de fumer", "reading": "day-fahnss duh few-may", "meaning": "No smoking", "kind": "warn" },
+      { "text": "Danger", "reading": "dahn-zhay", "meaning": "Danger", "kind": "warn" }
+    ]
+  }
+]

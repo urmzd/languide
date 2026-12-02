@@ -291,6 +291,8 @@ These characters appear on signs, menus, tickets, payment screens, calendars and
 
 ## Common Signs to Read Whole
 
+![Six signs: 入口 entrance and 出口 exit in green, 洗手间 restroom and 售票处 ticket office in black, 禁止吸烟 no smoking and 小心地滑 caution, wet floor in yellow.](../figures/signs.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | Entrance | 入口 | rùkǒu | Doors, stations, car parks |

@@ -59,8 +59,14 @@ Parse the language slug from the arguments (lowercase, no spaces). If no languag
 7. **Register the language:**
    - Add `paths/<slug>/path.tsv` and `paths/<slug>/README.md`, modelled on an existing path
    - If the script is not Latin, add the slug to the matching group at the top of `scripts/build-guide.sh`
+   - Add `languages/<slug>/guide.json` (copy an existing one) and a matching row in the README Languages table
 
-8. **Optionally generate a spec:**
+8. **Add figures:**
+   - Add `languages/<slug>/figures/figures.json` with a `signs` figure, using six rows from the chapter's own sign table, copied exactly
+   - Add a script or sound figure where a picture teaches (see the Figures table in `README.md` for the types)
+   - Run `node scripts/build-figures.mjs <slug>`, look at both SVG files, and show the light file in the chapter
+
+9. **Optionally generate a spec:**
    - Ask the user if they'd like a `languages/<slug>/spec.md` created (detailed content specification like the Japanese one)
 
 ## Output

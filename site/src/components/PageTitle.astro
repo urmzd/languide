@@ -1,0 +1,15 @@
+---
+import DefaultTitle from '@astrojs/starlight/components/PageTitle.astro';
+import library from '../generated/library.json';
+const path = Astro.url.pathname;
+const guide = library.guides.find((entry) => path === entry.href || path.startsWith(entry.href));
+const reading = guide && guide.href !== path;
+---
+<div class="book-heading" data-guide={guide?.slug}>
+{guide && <nav class="book-context" aria-label="Guide">
+  <a href="/">All guides</a>
+  {reading && <span aria-hidden="true">/</span>}
+  {reading && <a href={guide.href}>{guide.title}</a>}
+</nav>}
+<DefaultTitle />
+</div>

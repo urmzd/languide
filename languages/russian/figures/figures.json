@@ -1,0 +1,39 @@
+[
+  {
+    "name": "false-friends",
+    "type": "lookalikes",
+    "letters": [
+      { "letter": "В", "sound": "v" },
+      { "letter": "Н", "sound": "n" },
+      { "letter": "Р", "sound": "r" },
+      { "letter": "С", "sound": "s" },
+      { "letter": "У", "sound": "u" },
+      { "letter": "Х", "sound": "kh" }
+    ],
+    "word": {
+      "segments": [
+        { "text": "Р", "style": "accent" },
+        { "text": "Е" },
+        { "text": "С", "style": "accent" },
+        { "text": "ТО" },
+        { "text": "Р", "style": "accent" },
+        { "text": "А" },
+        { "text": "Н", "style": "accent" }
+      ],
+      "reading": "restorán",
+      "note": "restaurant, not \"PECTOPAH\""
+    }
+  },
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "ВХОД", "reading": "vkhod", "meaning": "Entrance", "kind": "way" },
+      { "text": "ВЫХОД", "reading": "výkhod", "meaning": "Exit", "kind": "way" },
+      { "text": "ТУАЛЕТ", "reading": "tualét", "meaning": "Toilet", "kind": "info" },
+      { "text": "КАССА", "reading": "kássa", "meaning": "Cash desk, ticket office", "kind": "info" },
+      { "text": "НЕ КУРИТЬ", "reading": "ne kurít'", "meaning": "No smoking", "kind": "warn" },
+      { "text": "ОСТОРОЖНО", "reading": "ostorózhno", "meaning": "Caution", "kind": "warn" }
+    ]
+  }
+]

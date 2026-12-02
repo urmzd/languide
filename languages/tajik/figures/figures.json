@@ -1,0 +1,25 @@
+[
+  {
+    "name": "two-scripts",
+    "type": "two-scripts",
+    "left": { "name": "Tajik, Cyrillic", "direction": "ltr" },
+    "right": { "name": "Persian script", "direction": "rtl" },
+    "rows": [
+      { "left": "модар", "right": "مادر", "reading": "modar", "meaning": "mother" },
+      { "left": "падар", "right": "پدر", "reading": "padar", "meaning": "father" },
+      { "left": "бародар", "right": "برادر", "reading": "barodar", "meaning": "brother" }
+    ]
+  },
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "Даромадгоҳ", "second": "درآمدگاه", "reading": "Daromadgoh", "meaning": "Entrance", "kind": "way" },
+      { "text": "Баромадгоҳ", "second": "برآمدگاه", "reading": "Baromadgoh", "meaning": "Exit", "kind": "way" },
+      { "text": "Ҳоҷатхона", "second": "حاجتخانه", "reading": "Hojatkhona", "meaning": "Toilet", "kind": "info" },
+      { "text": "Дорухона", "second": "داروخانه", "reading": "Dorukhona", "meaning": "Pharmacy", "kind": "info" },
+      { "text": "Хуш омадед", "second": "خوش آمدید", "reading": "Khush omaded", "meaning": "Welcome", "kind": "info" },
+      { "text": "Эҳтиёт", "second": "احتیاط", "reading": "Ehtiyot", "meaning": "Caution", "kind": "warn" }
+    ]
+  }
+]

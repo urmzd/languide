@@ -184,7 +184,10 @@ build_language() {
   local pdf_path="$combined_dir/${slug}-guide.pdf"
   local -a cmd=(
     pandoc "$combined_md" -o "$pdf_path"
-    --from=markdown
+    # A lone image stays an image: its alt text is not a caption.
+    --from=markdown-implicit_figures
+    # Chapters name their figures as ../figures/<name>.svg.
+    --resource-path "$lang_dir/chapters"
     --pdf-engine xelatex
     --toc --toc-depth=3 --number-sections
     -V "title=$(guide_title "$slug")"

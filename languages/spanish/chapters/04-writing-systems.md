@@ -132,6 +132,8 @@ Most phone keyboards offer Spanish characters by **long-pressing** the base lett
 
 ### Common Signs You'll See
 
+![Six signs: ENTRADA and SALIDA in green, CAJA and OBRAS in black, NO FUMAR and PELIGRO in yellow.](../figures/signs.svg)
+
 | Spanish | English | Where You'll See It |
 |---------|---------|-------------------|
 | SALIDA | Exit | Airports, metro, buildings |

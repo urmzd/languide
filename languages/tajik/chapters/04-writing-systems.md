@@ -347,6 +347,8 @@ Translation:
 
 ### Signs in Cyrillic
 
+![Six signs, each in Cyrillic and in Persian script: Даромадгоҳ entrance and Баромадгоҳ exit in green, Ҳоҷатхона toilet, Дорухона pharmacy and Хуш омадед welcome in black, and Эҳтиёт caution in yellow.](../figures/signs.svg)
+
 | English | Tajik | Persian script | Transliteration | Notes |
 |---------|-------|----------------|-----------------|-------|
 | Entrance | Даромадгоҳ | درآمدگاه | Daromadgoh | Iran: ورود (vorud) |
@@ -930,6 +932,10 @@ A heritage speaker is strong in the first direction. Reading Persian script alou
 ### Common Words in Both Scripts
 
 Read each word in one script. Cover the other columns and check.
+
+
+![Three words in both scripts: модар and مادر for mother, падар and پدر for father, бародар and برادر for brother. An arrow shows that Cyrillic runs left to right and Persian script runs right to left.](../figures/two-scripts.svg)
+
 
 | English | Tajik | Persian script | Transliteration |
 |---------|-------|----------------|-----------------|

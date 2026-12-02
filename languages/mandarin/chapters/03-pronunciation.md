@@ -16,6 +16,8 @@ Mandarin has a small set of sounds: about 400 syllables before tones. Each sylla
 | Fourth | à | 5 to 1 | Sharp fall, like a firm "No!" | 骂 mà | to scold |
 | Neutral | a | Short and light | No fixed pitch. Unstressed | 吗 ma | question particle |
 
+![Pitch contours of the four tones on a scale from 1, low, to 5, high: the first tone stays at 5, the second rises from 3 to 5, the third falls from 2 to 1 and its rise to 4 is dotted, and the fourth falls from 5 to 1.](../figures/tones.svg)
+
 ### Advice for English Speakers
 
 - **First tone:** Start higher than feels natural and do not let the pitch drop at the end.

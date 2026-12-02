@@ -1,0 +1,21 @@
+[
+  {
+    "name": "joining",
+    "type": "joining",
+    "word": "مدير",
+    "direction": "read from right to left",
+    "groups": [[0, 1], [2, 3]]
+  },
+  {
+    "name": "signs",
+    "type": "signs",
+    "items": [
+      { "text": "مدخل", "reading": "madkhal", "meaning": "entrance", "kind": "way" },
+      { "text": "مخرج", "reading": "makhraj", "meaning": "exit", "kind": "way" },
+      { "text": "دورات المياه", "reading": "dawrāt al-miyāh", "meaning": "toilets", "kind": "info" },
+      { "text": "استقبال", "reading": "istiqbāl", "meaning": "reception", "kind": "info" },
+      { "text": "ممنوع التدخين", "reading": "mamnūʿ at-tadkhīn", "meaning": "no smoking", "kind": "warn" },
+      { "text": "خطر", "reading": "khaṭar", "meaning": "danger", "kind": "warn" }
+    ]
+  }
+]
