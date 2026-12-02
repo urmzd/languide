@@ -26,6 +26,8 @@ This chapter covers browsing, sizes and colors, prices, mobile payment, returns,
 
 ### What Staff Say
 
+![A short exchange in a shop: the clerk says 随便看看, you ask 有新的吗？, the clerk answers 这是最后一个了, and you say 我要这个.](../figures/dialogue-shop.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | Welcome | 欢迎光临 | Huānyíng guānglín | You will hear this at the door. No reply is needed |

@@ -302,6 +302,8 @@ Work chat is short. Always acknowledge an instruction.
 
 ### Phone Calls
 
+![A phone call to a manager: the assistant says 喂，你好, you ask 请问李经理在吗？, the answer is 他现在不在, and you say 我晚点儿再打.](../figures/dialogue-work.svg)
+
 | English | Chinese | Pinyin | Notes |
 |---------|---------|--------|-------|
 | Hello (on the phone) | 喂，你好 | Wéi, nǐ hǎo | 喂 is used only on the phone |

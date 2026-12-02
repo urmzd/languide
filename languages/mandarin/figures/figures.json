@@ -219,5 +219,141 @@
       "reading": "dìtiě zhàn",
       "meaning": "subway station"
     }
+  },
+  {
+    "name": "dialogue-taxi",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Driver",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "B",
+        "text": "师傅，去机场",
+        "reading": "Shīfu, qù jīchǎng",
+        "meaning": "To the airport, please"
+      },
+      {
+        "who": "A",
+        "text": "走高速吗？",
+        "reading": "Zǒu gāosù ma?",
+        "meaning": "Shall we take the expressway?"
+      },
+      {
+        "who": "B",
+        "text": "走高速吧",
+        "reading": "Zǒu gāosù ba",
+        "meaning": "Yes, take the expressway"
+      }
+    ]
+  },
+  {
+    "name": "dialogue-shop",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Clerk",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "A",
+        "text": "随便看看",
+        "reading": "Suíbiàn kànkan",
+        "meaning": "Have a look"
+      },
+      {
+        "who": "B",
+        "text": "有新的吗？",
+        "reading": "Yǒu xīn de ma?",
+        "meaning": "Do you have a new one?"
+      },
+      {
+        "who": "A",
+        "text": "这是最后一个了",
+        "reading": "Zhè shì zuìhòu yí ge le",
+        "meaning": "This is the last one"
+      },
+      {
+        "who": "B",
+        "text": "我要这个",
+        "reading": "Wǒ yào zhège",
+        "meaning": "I will take this one"
+      }
+    ]
+  },
+  {
+    "name": "dialogue-hotel",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Clerk",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "A",
+        "text": "您有预订吗？",
+        "reading": "Nín yǒu yùdìng ma?",
+        "meaning": "Do you have a booking?"
+      },
+      {
+        "who": "B",
+        "text": "我订了房间",
+        "reading": "Wǒ dìng le fángjiān",
+        "meaning": "I booked a room"
+      },
+      {
+        "who": "A",
+        "text": "请出示您的证件",
+        "reading": "Qǐng chūshì nín de zhèngjiàn",
+        "meaning": "Please show your ID"
+      },
+      {
+        "who": "B",
+        "text": "这是我的护照",
+        "reading": "Zhè shì wǒ de hùzhào",
+        "meaning": "Here is my passport"
+      },
+      {
+        "who": "A",
+        "text": "这是您的房卡",
+        "reading": "Zhè shì nín de fángkǎ",
+        "meaning": "Here is your room card"
+      }
+    ]
+  },
+  {
+    "name": "dialogue-work",
+    "type": "dialogue",
+    "speakers": {
+      "A": "Assistant",
+      "B": "You"
+    },
+    "turns": [
+      {
+        "who": "A",
+        "text": "喂，你好",
+        "reading": "Wéi, nǐ hǎo",
+        "meaning": "Hello (on the phone)"
+      },
+      {
+        "who": "B",
+        "text": "请问李经理在吗？",
+        "reading": "Qǐngwèn Lǐ jīnglǐ zài ma?",
+        "meaning": "Is Manager Li there?"
+      },
+      {
+        "who": "A",
+        "text": "他现在不在",
+        "reading": "Tā xiànzài bú zài",
+        "meaning": "He is not here at the moment"
+      },
+      {
+        "who": "B",
+        "text": "我晚点儿再打",
+        "reading": "Wǒ wǎn diǎnr zài dǎ",
+        "meaning": "I will call again later"
+      }
+    ]
   }
 ]
